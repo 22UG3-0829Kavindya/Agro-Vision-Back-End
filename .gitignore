@@ -20,11 +20,9 @@ env/
 
 # Models and data - CRITICAL!
 # Do not commit large model files. Use Git LFS if needed.
-*.h5
 *.keras
 *.pb
 *.tflite
-models/
 data/
 train/
 validation/
