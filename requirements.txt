@@ -1,0 +1,9 @@
+tensorflow==2.16.1
+fastapi
+uvicorn
+pillow
+python-multipart
+joblib==1.4.2
+scikit-learn==1.6.1
+numpy>=1.23
+scipy>=1.10
